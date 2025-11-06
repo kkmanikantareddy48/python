@@ -1,0 +1,5 @@
+fp1=open('data.txt','r')
+data=fp1.read()
+fp2=open('abc txt','a')
+txt (data)
+print('new file created')

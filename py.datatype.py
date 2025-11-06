@@ -1,0 +1,16 @@
+eid=101
+ename="rahul"
+esal=45000.45
+c=10+2j
+avail=true
+elocation=["kadapa","vellaturu","usa"]
+uids(101,102,103,104)
+eids={101,102,103,104}
+emp={
+    'ename':"rahul",
+    'age':56,
+}
+print(type(eid))
+print(type(ename))
+print(type(esal))
+print(type())
